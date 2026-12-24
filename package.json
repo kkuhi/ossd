@@ -1,0 +1,1 @@
+{"name":"osu-skin-studio","private":true,"version":"0.1.0","license":"MIT","scripts":{"dev":"tauri dev","build":"tauri build","test":"python3 tests/smoke.py"},"devDependencies":{"@tauri-apps/cli":"^2"}}
